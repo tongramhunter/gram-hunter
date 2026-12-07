@@ -33,6 +33,7 @@ const n=parseN(t.split(/\s+/)[1]);
 if(!n)return tg("sendMessage",{chat_id:chat,text:"Формат: /topup 100(число от 1 до 10000)"});
 return invoice(chat,n)}
 if(t.startsWith("/balance"))return tg("sendMessage",{chat_id:chat,text:`Баланс: ${user(uid).stars} ⭐`});
+}
 async function poll(){
 let offset=0;
 for(;;){
